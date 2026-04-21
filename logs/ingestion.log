@@ -1,0 +1,3 @@
+2026-04-20 19:05:16,894 - ERROR - Schema inválido. Colunas faltando: {'name', 'value', 'id'}
+2026-04-20 20:50:56,264 - INFO - Schema válido.
+2026-04-20 20:51:02,309 - INFO - Schema válido.
